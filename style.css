@@ -1,0 +1,661 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  overflow-x: hidden; 
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #2b1e18; /* dark coffee background */
+  color: #fff;
+  min-height: 100vh;
+  line-height: 1.6;
+  
+}
+/* Style for script fonts (used in slide 6) */
+.quote-text, .newsletter-section h2 {
+    
+    font-family: 'Dancing Script', cursive; 
+    line-height: 1.2;
+}
+
+/* ========================================= */
+/* --- Navbar (Slide 1) --- */
+/* ========================================= */
+.navbar {
+  margin: 8px;
+  background-color: #2b1e18;
+  padding: 15px 50px; 
+}
+
+.container-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-brand img {
+  display: block;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 30px; 
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  margin-right: 30px; 
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #f8d7b0;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #f8d7b0;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+
+/* ========================================= */
+/* --- Hero Section (Slide 2) --- */
+/* ========================================= */
+.hero {
+  margin: 25px auto; 
+  width: 90%; 
+  max-width: 1200px; 
+  background: linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.15));
+  border-radius: 12px;
+  padding: 50px 60px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero .art {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.art .cup { 
+  max-width: 420px; 
+  width: 100%; 
+  transform: translateY(-10px); 
+}
+
+.hero .content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-right: 10px;
+}
+
+.tagline {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #f1c777;
+  font-weight: 600;
+}
+
+.headline {
+  font-family: "Pacifico", cursive;
+  font-size: 64px;
+  line-height: 0.95;
+  color: #fff;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.5);
+}
+
+.subtext {
+  margin-top: 20px; 
+  max-width: 450px;
+  color: #d9d0c9;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cta-row {
+  margin-top: 12px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.btn {
+  background: #f0c542;
+  color: #2b1e18;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(240,197,66,0.18);
+}
+
+
+/* ========================================= */
+/* --- Products Section (Slide 3) --- */
+/* ========================================= */
+.coffee-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.top-content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 60px;
+}
+
+.intro-text {
+  flex: 1;
+  max-width: 350px;
+  margin-right: 50px;
+}
+
+.scroll-down {
+  margin-top: 30px;
+  background: #f0c542;
+  color: #2b1e18;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(240,197,66,0.18);
+  display: inline-block;
+}
+
+.intro-text p {
+  margin-top: 25px;
+  font-size: 1em;
+  color: #ccc;
+}
+
+.products-grid {
+  display: flex;
+  gap: 20px; 
+  flex: 2;
+  justify-content: flex-end;
+}
+
+.product-item {
+  text-align: center;
+  width: 150px;
+  background-color: transparent; 
+}
+
+.product-image {
+  width: 150px; 
+  height: 150px;
+  background-color: #3b3334; 
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.product-name {
+  font-size: 1.3em;
+  margin: 5px 0;
+  color: #fff;
+}
+
+.product-price {
+  font-size: 1em;
+  color: #aaa;
+  margin: 0;
+}
+
+/* ========================================= */
+/* --- History Section (Slide 4) --- */
+/* ========================================= */
+.history-section {
+  background-color: #f7f7f7; 
+  border-radius: 15px; 
+  padding: 60px 40px;
+  margin-top: 30px;
+  color: #333; 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.history-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.history-image-box {
+  flex: 1;
+  min-width: 45%;
+  height: 400px; 
+  background-color: #5d4037; 
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+}
+
+.history-text {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.history-title {
+  font-family: 'Pacifico', cursive; 
+  font-size: 3em;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.history-text p {
+  font-size: 1.1em;
+  color: #555;
+}
+
+/* ========================================= */
+/* --- Steps Section (Slide 5) --- */
+/* ========================================= */
+.container-5 {
+  margin: 50px auto;
+  max-width: 1200px;
+  width: 100%;
+  padding: 40px 20px;
+  background-color: #4e342e;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  margin-top: 40px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.header img {
+  max-width: 80%;
+  height: auto;
+}
+
+.steps-flow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  margin-bottom: 100px;
+}
+
+.steps-flow::before {
+  content: '';
+  position: absolute;
+  top: 25%;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background-color: #a1887f; 
+  z-index: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.step-number-container {
+  width: 80px; 
+  height: 80px;
+  border-radius: 50%;
+  background-color: #6d4c41;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  box-shadow: 0 0 0 5px #4e342e;
+  position: relative;
+}
+
+.step-number {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #ffeb3b; 
+}
+
+.step-stage-image {
+  width:180px; 
+  height:180px;
+  border-radius: 50%;
+  background-color: #4e342e; 
+  border: 2px solid #a1887f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.stage-01, .stage-02, .stage-03 { 
+  background-color: #795548; 
+} 
+
+.step-description {
+  background-color: #6d4c41;
+  padding: 15px;
+  height: 130px; /* Adjusted height */
+  width: 100%; /* Changed to 100% to fill container */
+  max-width: 300px; /* Added max width */
+  border-radius: 8px;
+  text-align: left;
+  margin-top: 20px;
+  line-height: 1.4;
+  min-height: 80px;
+}
+
+
+/* ========================================= */
+/* --- Testimonial Section (Slide 6) --- */
+/* ========================================= */
+.slide-6{
+  background-color: #f8f8f8; 
+  padding: 80px 0; 
+}
+
+.hero-section {
+  height: auto;
+  background-color: white; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.quote-content {
+  flex: 1;
+  padding-right: 40px;
+  color: #4a4a4a;
+}
+
+.quote-text {
+  font-size: 3.5em;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.author {
+  display: block;
+  font-size: 1em;
+  font-style: italic;
+  color: #777;
+  margin-top: 20px;
+}
+
+.image-box {
+  width: 400px;
+  height: 300px;
+  border-radius: 10px; 
+  background-color: #4a4a4a;
+  background-size: cover;
+  background-position: center;
+}
+
+/* ========================================= */
+/* --- Newsletter/Footer (Slide 7) --- */
+/* ========================================= */
+.newsletter-section {
+  height: auto; /* Removed fixed height */
+  background-color: #2c2727;
+  color: white;
+  padding: 60px 40px 80px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 30px 30px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative; 
+}
+
+.newsletter-content {
+  flex-basis: 45%;
+}
+
+.brand {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.logo {
+  margin-right: 5px;
+  font-size: 1.5em;
+}
+
+.newsletter-section h2 {
+  font-size: 2.5em;
+  margin: 0;
+}
+
+.form-and-info {
+  flex-basis: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+} 
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 450px; 
+}
+
+.form-group input {
+  flex-grow: 1;
+  padding: 15px 20px;
+  border: 1px solid #555;
+  border-radius: 25px;
+  background-color: #444;
+  color: white;
+  font-size: 1em;
+  outline: none;
+}
+
+.subscribe-btn {
+  margin-top: 25px;
+  width: 200px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 25px;
+  background-color: #e5b97d; 
+  color: #3e2723; 
+  font-weight: bold;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  white-space: nowrap; 
+}
+
+.subscribe-btn:hover {
+  background-color: #d8a565;
+}
+
+.privacy-text {
+  margin-top: 50px;
+  font-size: 0.8em;
+  color: #aaa;
+  margin-top: 15px;
+  text-align: right;
+}
+
+.privacy-text a {
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px dotted white;
+}
+
+.newsletter-section::after {
+  content: "© Copyright 2025 | All rights reserved";
+  position: absolute;
+  bottom: 20px; 
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.7em;
+  color: #555;
+  white-space: nowrap;
+}
+
+
+/* ========================================= */
+/* --- RESPONSIVE MEDIA QUERIES --- */
+/* ========================================= */
+
+/* --- Tablet (Max-width: 992px) --- */
+@media (max-width: 992px) {
+    /* Navbar */
+    .navbar { padding: 10px 20px; }
+    .navbar-links { gap: 20px; }
+    .nav-link { font-size: 15px; margin-right: 0; }
+
+    /* Hero Section (Slide 2) */
+    .hero {
+        padding: 40px 30px;
+        flex-direction: column; 
+        text-align: center;
+        margin: 20px auto;
+    }
+    .hero .art { order: 2; margin-top: 30px; }
+    .hero .content { order: 1; padding-right: 0; align-items: center; }
+    .headline { font-size: 50px; }
+    .subtext { max-width: 80%; }
+    .cta-row { justify-content: center; }
+    .art .cup { max-width: 350px; }
+
+    /* Products Section (Slide 3) */
+    .top-content {
+        flex-direction: column; 
+        padding-bottom: 30px;
+    }
+    .intro-text { max-width: 100%; margin-right: 0; margin-bottom: 30px; }
+    .products-grid {
+        justify-content: space-around; 
+        flex-wrap: wrap;
+    }
+
+    /* History Section (Slide 4) */
+    .history-container { flex-direction: column; text-align: center; }
+    .history-image-box { min-width: 100%; height: 280px; }
+    .history-text { padding-left: 0; margin-top: 20px; }
+    .history-title { font-size: 2.5em; }
+
+    /* Process Flow (Slide 5) */
+    .steps-flow {
+        flex-wrap: wrap; 
+        justify-content: space-around;
+        margin-bottom: 40px;
+    }
+    .steps-flow::before { display: none; } /* Hide line */
+    .step { width: 48%; margin-bottom: 40px; }
+    .step-description { min-height: 100px; }
+
+    /* Testimonial (Slide 6) */
+    .hero-section {
+        flex-direction: column; 
+        padding: 30px;
+        margin: 0 20px;
+    }
+    .quote-content { padding-right: 0; text-align: center; margin-bottom: 30px; }
+    .quote-text { font-size: 2.5em; }
+    .image-box { width: 100%; max-width: 400px; height: 250px; }
+
+    /* Newsletter/Footer (Slide 7) */
+    .newsletter-section {
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px 80px;
+    }
+    .newsletter-content { flex-basis: 100%; margin-bottom: 30px; }
+    .form-and-info { flex-basis: 100%; align-items: center; }
+    .privacy-text { text-align: center; }
+}
+
+
+/* --- Mobile (Max-width: 576px) --- */
+@media (max-width: 576px) {
+    /* Navbar */
+    .navbar { padding: 10px; }
+    .container-1 { flex-direction: column; align-items: center; }
+    .navbar-links { margin-top: 15px; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .nav-link { font-size: 13px; }
+
+    /* Hero Section (Slide 2) */
+    .hero { padding: 20px 15px; }
+    .headline { font-size: 40px; }
+    .art .cup { max-width: 250px; }
+    .cta-row { flex-direction: column; gap: 10px; }
+    .btn { width: 100%; max-width: 250px; text-align: center; }
+
+    /* Products Section (Slide 3) */
+    .coffee-section { padding: 20px 10px; }
+    .products-grid {
+        flex-direction: column; 
+        align-items: center;
+    }
+    .product-item { width: 100%; max-width: 150px; margin-bottom: 20px; }
+    .product-image { width: 120px; height: 120px; }
+
+    /* History Section (Slide 4) */
+    .history-section { padding: 30px 15px; }
+    .history-title { font-size: 2em; }
+
+    /* Process Flow (Slide 5) */
+    .step { width: 100%; margin-bottom: 30px; } /* Single column view */
+    .step-stage-image { width: 120px; height: 120px; }
+    .step-number-container { width: 60px; height: 60px; }
+    .step-number { font-size: 1.5em; }
+    .step-description { height: auto; padding: 10px; font-size: 0.9em; }
+
+    /* Testimonial (Slide 6) */
+    .quote-text { font-size: 1.8em; }
+    .image-box { width: 100%; height: 200px; }
+
+    /* Newsletter/Footer (Slide 7) */
+    .form-group { flex-direction: column; gap: 15px; }
+    .subscribe-btn { width: 100%; max-width: 300px; }
+    .newsletter-section h2 { font-size: 2em; }
+}
